@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fgyms\u002F[slug]","\u002Fgyms\u002Farea\u002F[pref]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
